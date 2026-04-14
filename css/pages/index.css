@@ -385,3 +385,149 @@
   box-shadow: var(--shadow);
 }
 
+/* Metrics band */
+.metrics-band {
+  margin-top: 0.25rem;
+  margin-bottom: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .metrics-band {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .metrics-band {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.metric-card {
+  border: 1px solid var(--border-section);
+  border-radius: var(--radius);
+  background: linear-gradient(155deg, #ffffff, #f0fdfa);
+  box-shadow: var(--shadow-section);
+  padding: 1.15rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.metric-card strong {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  color: var(--accent-hover);
+}
+
+.metric-card span {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Treatment journey */
+.journey-grid {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .journey-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.journey-step {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-section);
+  background: #fff;
+  padding: 1.25rem;
+  box-shadow: var(--shadow-section);
+}
+
+.journey-step h3 {
+  margin: 0.4rem 0 0.3rem;
+}
+
+.journey-step p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.journey-step__num {
+  display: inline-flex;
+  min-width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-hover);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* Patient stories */
+.stories-wrap {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 2rem 1.25rem;
+  border: 1px solid var(--border-section);
+  border-radius: 1.25rem;
+  background: linear-gradient(180deg, #fff 0%, #f8fafc 100%);
+  box-shadow: var(--shadow-section);
+}
+
+@media (min-width: 640px) {
+  .stories-wrap {
+    padding: 2.5rem 2rem;
+  }
+}
+
+.stories-head p {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  max-width: 38rem;
+}
+
+.stories-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .stories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.story-card {
+  border-radius: var(--radius);
+  border: 1px solid var(--border-section);
+  background: #fff;
+  box-shadow: var(--shadow);
+  padding: 1.2rem 1rem;
+}
+
+.story-card p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #334155;
+  line-height: 1.65;
+}
+
+.story-card strong {
+  display: block;
+  margin-top: 0.8rem;
+  font-size: 0.8125rem;
+  color: var(--accent-hover);
+}
+

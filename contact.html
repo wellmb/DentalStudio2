@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Контакты DentalStudio: адрес, телефон, часы работы и форма обратной связи." />
-    <title>Контакты | DentalStudio</title>
+    <meta name="description" content="DentalStudio contact page: address, phone, opening hours, and appointment form." />
+    <title>Contact | DentalStudio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,24 +19,24 @@
 
     <main id="content" class="page-reveal section wrap">
       <header>
-        <h1>Контакты</h1>
+        <h1>Contact</h1>
         <p class="lead" style="margin-top: 1rem">
-          Приходите на консультацию или напишите нам — подскажем, как лучше спланировать визит и к какому специалисту
-          записаться.
+          Book a consultation or send us a message. Our coordinators will help you choose the right specialist and
+          schedule.
         </p>
       </header>
 
       <div class="contact-grid">
         <div>
           <div class="map-placeholder">
-            <div class="map-placeholder__inner" role="img" aria-label="Заглушка карты">
+            <div class="map-placeholder__inner" role="img" aria-label="Map placeholder">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
-              <p>Карта: заглушка</p>
+              <p>Map placeholder</p>
               <small
-                >Подключите Яндекс.Карты или Google Maps — вставьте iframe или скрипт с координатами клиники.</small
+                >Embed Yandex Maps or Google Maps by inserting an iframe or script with clinic coordinates.</small
               >
             </div>
           </div>
@@ -50,8 +50,8 @@
                 </svg>
               </span>
               <div>
-                <strong>Адрес</strong>
-                <span>г. Москва, ул. Примерная, д. 10, эт. 3</span>
+                <strong>Address</strong>
+                <span>1450 Westwood Blvd, Los Angeles, CA 90024</span>
               </div>
             </li>
             <li>
@@ -63,8 +63,8 @@
                 </svg>
               </span>
               <div>
-                <strong>Телефон</strong>
-                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                <strong>Phone</strong>
+                <a href="tel:+13235550148">+1 (323) 555-0148</a>
               </div>
             </li>
             <li>
@@ -75,11 +75,11 @@
                 </svg>
               </span>
               <div>
-                <strong>Часы работы</strong>
+                <strong>Opening hours</strong>
                 <ul class="hours-rows">
-                  <li><span>Пн — пт</span><span>9:00 — 21:00</span></li>
-                  <li><span>Суббота</span><span>10:00 — 18:00</span></li>
-                  <li><span>Воскресенье</span><span>выходной</span></li>
+                  <li><span>Monday-Friday</span><span>8:00 AM-7:00 PM</span></li>
+                  <li><span>Saturday</span><span>9:00 AM-3:00 PM</span></li>
+                  <li><span>Sunday</span><span>Closed</span></li>
                 </ul>
               </div>
             </li>
@@ -88,29 +88,29 @@
 
         <div>
           <form id="contact-form" class="form-card" action="#" method="post" novalidate>
-            <h2>Форма обратной связи</h2>
-            <p>Оставьте контакты и кратко опишите запрос — мы перезвоним в рабочее время.</p>
+            <h2>Appointment request</h2>
+            <p>Leave your contacts and a short request. We will call you back during business hours.</p>
             <div class="form-fields">
               <div class="form-field">
                 <label>
-                  <span>Имя</span>
-                  <input type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться" />
+                  <span>Name</span>
+                  <input type="text" name="name" required autocomplete="name" placeholder="How should we address you?" />
                 </label>
               </div>
               <div class="form-field">
                 <label>
-                  <span>Телефон</span>
-                  <input type="tel" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__" />
+                  <span>Phone</span>
+                  <input type="tel" name="phone" required autocomplete="tel" placeholder="+1 (___) ___-____" />
                 </label>
               </div>
               <div class="form-field">
                 <label>
-                  <span>Сообщение</span>
-                  <textarea name="message" rows="4" placeholder="Желаемое направление, удобное время или вопрос"></textarea>
+                  <span>Message</span>
+                  <textarea name="message" rows="4" placeholder="Preferred service, convenient time, or your question"></textarea>
                 </label>
               </div>
             </div>
-            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 0.5rem">Отправить</button>
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 0.5rem">Send request</button>
             <p id="form-success" class="form-success" role="status" aria-live="polite"></p>
           </form>
         </div>
